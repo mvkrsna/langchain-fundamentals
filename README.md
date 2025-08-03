@@ -23,4 +23,11 @@
 - Vector store demonstrations with Faiss and ChromaDB
 - Sample datasets and resources for experimentation
 
-## Project Structure
+## Usage
+Open the Jupyter Notebooks in your preferred environment (e.g., Jupyter Lab, VS Code).
+Follow the notebooks in order for a guided learning experience.
+Experiment with the provided datasets and modify code as needed.
+
+## Requirements
+Python 3.8+
+See requirements.txt for a full list of dependencies.
