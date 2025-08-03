@@ -1,0 +1,18 @@
+langchain
+python-dotenv
+ipykernel
+langchain_community
+pypdf
+bs4
+arxiv
+pymupdf
+wikipedia
+langchain-text-splitters
+langchain-openai
+chromadb
+sentence_transformers # Embedding with Hugging Face
+langchain_huggingface #langchain huggingface integration
+faiss-cpu # FAISS for vector storage
+chromadb # Chroma for vector storage
+langchain_chroma # langchain chroma integration
+langchain-ollama # langchain ollama integration
