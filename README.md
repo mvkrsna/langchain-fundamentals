@@ -21,22 +21,3 @@ Embedding generation with HuggingFace, Ollama, and OpenAI
 Vector store demonstrations with Faiss and ChromaDB
 Sample datasets and resources for experimentation
 
-1-LangChain_Learning/
-  requirements.txt
-  2-DataIngestion/
-    3.2-DataIngestion.ipynb
-    records.xml, speech.txt, attention.pdf
-  3-DataTransformation/
-    3.3-Recursivecharactertextsplitter.ipynb
-    ...
-  4-Embeddings/
-    embeddingWithHuggingface.ipynb
-    embeddingWithOllama.ipynb
-    embeddingWithOpenAi.ipynb
-    ...
-  5-VectorStore/
-    5.1-Faiss.ipynb
-    5.2-Chroma.ipynb
-    chromadb/, faiss_index/
-
-
